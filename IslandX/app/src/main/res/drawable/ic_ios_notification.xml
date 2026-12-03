@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- SF Symbols bell.badge silhouette: ice-white bell + clapper with clean top-right badge notch -->
+    <path
+        android:fillColor="#F5F7FA"
+        android:pathData="M11.0,2.3C10.35,2.3 9.95,2.75 9.95,3.45L9.95,3.9C7.35,4.4 5.75,6.65 5.75,9.7C5.75,12.2 4.8,14.15 3.65,15.35C3.15,15.88 3.5,16.85 4.25,16.85L17.75,16.85C18.5,16.85 18.85,15.88 18.35,15.35C17.2,14.15 16.25,12.2 16.25,9.7A4.18,4.18 0 0,1 13.4,4.45C12.95,4.22 12.5,4.02 12.05,3.9L12.05,3.45C12.05,2.75 11.65,2.3 11.0,2.3ZM8.65,18.2L13.35,18.2C13.15,19.65 12.18,20.75 11.0,20.75C9.82,20.75 8.85,19.65 8.65,18.2Z" />
+    <!-- iOS Coral-Red notification badge dot -->
+    <path
+        android:fillColor="#FF453A"
+        android:pathData="M17.4,5.7m-2.65,0a2.65,2.65 0 1,0 5.3,0a2.65,2.65 0 1,0 -5.3,0" />
+</vector>

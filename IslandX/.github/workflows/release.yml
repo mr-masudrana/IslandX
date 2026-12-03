@@ -1,0 +1,116 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'          # যেমন: v1.0.0, v1.2.0-beta
+  workflow_dispatch:   # হাতে চালালে শুধু APK/AAB আর্টিফ্যাক্ট তৈরি হবে, রিলিজ হবে না
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Resolve version from tag
+        id: ver
+        run: |
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            VERSION="${GITHUB_REF_NAME#v}"
+            BASE="${VERSION%%-*}"
+            IFS='.' read -r MAJOR MINOR PATCH <<< "$BASE"
+            CODE=$(( MAJOR * 10000 + MINOR * 100 + ${PATCH:-0} ))
+            sed -i "s/versionName = \".*\"/versionName = \"${VERSION}\"/" app/build.gradle.kts
+            sed -i "s/versionCode = [0-9]*/versionCode = ${CODE}/" app/build.gradle.kts
+          else
+            VERSION="dev-${GITHUB_RUN_NUMBER}"
+          fi
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          echo "Building version: ${VERSION}"
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest
+
+      - name: Prepare signing keystore
+        id: signing
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          if [[ -n "${KEYSTORE_BASE64}" ]]; then
+            echo "${KEYSTORE_BASE64}" | base64 --decode > "${RUNNER_TEMP}/release.jks"
+            {
+              echo "storeFile=${RUNNER_TEMP}/release.jks"
+              echo "storePassword=${KEYSTORE_PASSWORD}"
+              echo "keyAlias=${KEY_ALIAS}"
+              echo "keyPassword=${KEY_PASSWORD}"
+            } > keystore.properties
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::KEYSTORE_BASE64 secret সেট করা নেই — APK unsigned হবে।"
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build release APK and AAB
+        run: ./gradlew assembleRelease bundleRelease
+
+      - name: Collect artifacts
+        run: |
+          mkdir -p dist
+          VERSION="${{ steps.ver.outputs.version }}"
+          SUFFIX=""
+          if [[ "${{ steps.signing.outputs.signed }}" != "true" ]]; then SUFFIX="-unsigned"; fi
+          APK=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          AAB=$(find app/build/outputs/bundle/release -name "*.aab" | head -n 1)
+          cp "$APK" "dist/IslandX-v${VERSION}${SUFFIX}.apk"
+          if [[ -n "$AAB" ]]; then cp "$AAB" "dist/IslandX-v${VERSION}.aab"; fi
+          (cd dist && sha256sum * > SHA256SUMS.txt)
+          ls -la dist
+
+      - name: Build release notes from CHANGELOG
+        if: github.ref_type == 'tag'
+        run: |
+          VERSION="${{ steps.ver.outputs.version }}"
+          awk -v v="$VERSION" '/^## \[/{p = index($0, "[" v "]") > 0; next} p' CHANGELOG.md > release_notes.md
+          if [[ ! -s release_notes.md ]]; then
+            echo "IslandX v${VERSION}" > release_notes.md
+          fi
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: IslandX-${{ steps.ver.outputs.version }}
+          path: dist/*
+
+      - name: Create GitHub Release
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v2
+        with:
+          name: IslandX v${{ steps.ver.outputs.version }}
+          body_path: release_notes.md
+          files: dist/*
+          prerelease: ${{ contains(steps.ver.outputs.version, '-') }}
+
+      - name: Clean up keystore
+        if: always()
+        run: rm -f keystore.properties "${RUNNER_TEMP}/release.jks"

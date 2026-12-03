@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">IslandX</string>
+    <string name="app_subtitle">इंटरैक्टिव कटआउट ओवरले</string>
+    <string name="channel_name">IslandX स्थिति</string>
+    <string name="channel_desc">सक्रिय ओवरले सेवा</string>
+    <string name="service_notification_title">IslandX सक्रिय है</string>
+    <string name="service_notification_desc">कैमरा पंच-होल ओवरले चल रहा है</string>
+
+    <string name="status_active">सक्रिय</string>
+    <string name="status_paused">रुका हुआ</string>
+    <string name="status_granted">तैयार</string>
+
+    <string name="section_permissions">सिस्टम अनुमतियां</string>
+    <string name="perm_overlay_title">ओवरले विंडो</string>
+    <string name="perm_overlay_desc">कैमरा कटआउट के चारों ओर दिखाएं</string>
+    <string name="perm_notif_title">नोटिफिकेशन एवं मीडिया</string>
+    <string name="perm_notif_desc">लाइव संगीत और WhatsApp उत्तर</string>
+    <string name="perm_accessibility_title">अपफ्रंट ओवरले</string>
+    <string name="perm_accessibility_desc">स्टेटस बार के ऊपर रहे, पैनल पर छिपे</string>
+    <string name="perm_post_notif_title">सर्विस अलर्ट</string>
+    <string name="perm_post_notif_desc">एंड्रॉइड 13+ बैकग्राउंड स्थिरता</string>
+    <string name="perm_battery_title">बैटरी व्हाइटलिस्ट</string>
+    <string name="perm_battery_desc">सिस्टम बैटरी सीमा से ओवरले को बचाएं</string>
+    <string name="btn_grant">अनुमति दें</string>
+
+    <string name="accessibility_service_name">IslandX अपफ्रंट ओवरले</string>
+    <string name="accessibility_service_desc">IslandX को स्टेटस बार के ऊपर रखता है और नोटिफिकेशन शेड खुलने पर छिपाता है</string>
+
+    <string name="section_ambience">एम्बिएंस एवं नियंत्रण</string>
+    <string name="theme_label">आइलैंड थीम</string>
+    <string name="theme_classic">क्लासिक</string>
+    <string name="theme_aurora">ऑरोरा</string>
+    <string name="theme_frost">फ्रॉस्ट</string>
+    <string name="theme_pixel">पिक्सेल</string>
+    <string name="slider_pill_scale">पिल स्केल</string>
+    <string name="setting_adaptive_glow">अडैप्टिव औरा ग्लो</string>
+    <string name="setting_adaptive_glow_desc">एल्बम आर्ट और ऐप रंग के अनुसार हल्की चमक</string>
+    <string name="ambient_mode_label">मीडिया बैकड्रॉप</string>
+    <string name="ambient_blur">ब्लर कवर</string>
+    <string name="ambient_gradient">ग्रेडिएंट</string>
+    <string name="ambient_off">प्योर ब्लैक</string>
+    <string name="setting_notif_quick_reply">क्विक रिप्लाई चिप्स</string>
+    <string name="setting_notif_quick_reply_desc">नोटिफिकेशन में इनलाइन रिप्लाई और प्रीसेट दिखाएं</string>
+    <string name="setting_haptics">टैक्टाइल हैप्टिक्स</string>
+    <string name="setting_haptics_desc">स्पर्श, सीक और रिप्लाई पर हल्का कंपन</string>
+    <string name="setting_show_lockscreen">लॉक स्क्रीन पर दिखाएं</string>
+    <string name="setting_show_lockscreen_desc">स्क्रीन लॉक होने पर भी मीडिया, कॉल और अलर्ट दिखाएं</string>
+    <string name="setting_hide_sensitive_lockscreen">लॉक स्क्रीन गोपनीयता</string>
+    <string name="setting_hide_sensitive_lockscreen_desc">अनलॉक करने तक संदेश भेजने वाला, चैट और त्वरित उत्तर छिपाएं</string>
+    <string name="setting_hide_shade">शेड खुलने पर छिपाएं</string>
+    <string name="setting_hide_shade_desc">क्विक सेटिंग्स पैनल खुलने पर स्वतः छिपे</string>
+    <string name="setting_hide_landscape">लैंडस्केप में छिपाएं</string>
+    <string name="setting_hide_landscape_desc">वीडियो और गेम में स्वतः छिप जाए</string>
+
+    <string name="section_calibration">पंच-होल कैलिब्रेशन</string>
+    <string name="calibration_desc">कटआउट गाइड रिंग के साथ 1dp सटीक नियंत्रण</string>
+    <string name="btn_guide_ring">गाइड रिंग</string>
+    <string name="slider_top_offset">ऊपरी गैप (Y)</string>
+    <string name="slider_horizontal_shift">केंद्र शिफ्ट (X)</string>
+    <string name="slider_idle_width">आइडल चौड़ाई</string>
+    <string name="slider_idle_height">आइडल ऊंचाई</string>
+    <string name="slider_corner_radius">कॉर्नर गोलाई</string>
+    <string name="btn_reset_defaults">डिफॉल्ट्स रीसेट करें</string>
+
+    <string name="section_simulate">लाइव इंजन एवं सैंडबॉक्स</string>
+    <string name="simulate_desc">स्टेटस, WhatsApp रिप्लाई और प्राथमिकता जांचें</string>
+    <string name="btn_test_music">संगीत</string>
+    <string name="btn_test_maps">मैप्स नेवि</string>
+    <string name="btn_test_charging">चार्जिंग</string>
+    <string name="btn_test_notif">WhatsApp</string>
+    <string name="btn_preempt_test">प्रिएम्प्ट</string>
+    <string name="btn_two_at_once">डुअल स्लॉट</string>
+    <string name="btn_test_reset">आइडल</string>
+    <string name="queue_status_active">इंजन कतार</string>
+    <string name="queue_status_empty">आइडल // कैमरा रैप</string>
+    <string name="queue_ui_mode">मोड</string>
+
+    <string name="charging_flash">फास्ट चार्ज</string>
+    <string name="charging_normal">चार्जिंग</string>
+    <string name="test_track_title">Starboy</string>
+    <string name="test_track_artist">The Weeknd</string>
+    <string name="test_sender_name">अमन</string>
+    <string name="test_message_content">क्या हाल है? चलते हैं क्या?</string>
+    <string name="playing_track_default">चल रहा ट्रैक</string>
+    <string name="music_default">संगीत</string>
+    <string name="notif_default">सूचना</string>
+    <string name="reply_hint">उत्तर लिखें...</string>
+
+    <string name="section_quick_calls">क्विक कॉल्स</string>
+    <string name="setting_quick_calls">स्वाइप क्विक कॉल्स</string>
+    <string name="setting_quick_calls_desc">पिल से स्वाइप करके फ़ोन या WhatsApp कॉल के लिए कॉन्टैक्ट खोलें</string>
+    <string name="perm_contacts_title">कॉन्टैक्ट्स अनुमति</string>
+    <string name="perm_contacts_desc">वैकल्पिक: फोटो, फ़ोन नंबर और WhatsApp लिंक के लिए</string>
+    <string name="perm_call_title">डायरेक्ट कॉल अनुमति</string>
+    <string name="perm_call_desc">वैकल्पिक: डायलर खोलने के बजाय सीधे कॉल लगाने के लिए</string>
+    <string name="btn_manage_contacts">कॉन्टैक्ट्स चुनें (अधिकतम 5)</string>
+    <string name="btn_grant_contacts">कॉन्टैक्ट्स और कॉल अनुमति दें</string>
+    <string name="btn_grant_call">डायरेक्ट कॉल अनुमति दें</string>
+    <string name="quick_calls_empty">तुरंत कॉल के लिए अपने 5 पसंदीदा कॉन्टैक्ट चुनें</string>
+    <string name="quick_calls_preview">प्रीव्यू</string>
+    <string name="btn_test_incoming_call">इनकमिंग कॉल</string>
+    <string name="btn_test_earbuds">ईयरबड्स</string>
+    <string name="perm_bluetooth_title">ब्लूटूथ बैटरी एक्सेस</string>
+    <string name="perm_bluetooth_desc">वैकल्पिक: ईयरबड्स का नाम और बैटरी रिंग दिखाएँ</string>
+    <string name="perm_whatsapp_fullscreen_title">सिर्फ आइलैंड WhatsApp कॉल्स</string>
+    <string name="perm_whatsapp_fullscreen_desc">WhatsApp की फुल-स्क्रीन नोटिफिकेशन बंद करें ताकि अनलॉक स्क्रीन पर सिर्फ आइलैंड में कॉल दिखे</string>
+    <string name="btn_open_settings">खोलें</string>
+    <string name="setting_double_tap_scanner">डबल-टैप QR स्कैनर</string>
+    <string name="setting_double_tap_scanner_desc">पिल पर डबल-टैप करके तुरंत अपना चुना हुआ QR या पेमेंट ऐप खोलें</string>
+    <string name="setting_double_tap_scanner_missing">कोई पेमेंट ऐप नहीं चुना गया — इंस्टॉल किया गया UPI ऐप स्वतः खुलेगा</string>
+</resources>

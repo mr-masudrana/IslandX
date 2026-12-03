@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">IslandX</string>
+    <string name="app_subtitle">ইন্টারঅ্যাক্টিভ কাটআউট ওভারলে</string>
+    <string name="channel_name">IslandX স্ট্যাটাস</string>
+    <string name="channel_desc">সক্রিয় ফোরগ্রাউন্ড সার্ভিস ওভারলে</string>
+    <string name="service_notification_title">IslandX সক্রিয় আছে</string>
+    <string name="service_notification_desc">হার্ডওয়্যার পাঞ্চ-হোল ওভারলে চলছে</string>
+
+    <string name="status_active">সক্রিয়</string>
+    <string name="status_paused">বিরতি</string>
+    <string name="status_granted">প্রস্তুত</string>
+
+    <string name="section_permissions">সিস্টেম অ্যাক্সেস</string>
+    <string name="perm_overlay_title">ওভারলে উইন্ডো</string>
+    <string name="perm_overlay_desc">ডিসপ্লে কাটআউটের চারপাশে আঁকার অনুমতি</string>
+    <string name="perm_notif_title">নোটিফিকেশন ও মিডিয়া</string>
+    <string name="perm_notif_desc">লাইভ ট্র্যাক ও WhatsApp রিপ্লাই</string>
+    <string name="perm_accessibility_title">আপফ্রন্ট ওভারলে</string>
+    <string name="perm_accessibility_desc">স্ট্যাটাস বারের উপরে থাকে, শেড টানলে নিজে থেকে লুকায়</string>
+    <string name="perm_post_notif_title">সার্ভিস অ্যালার্ট</string>
+    <string name="perm_post_notif_desc">Android 13+ ব্যাকগ্রাউন্ডে সচল রাখার জন্য</string>
+    <string name="perm_battery_title">ব্যাটারি হোয়াইটলিস্ট</string>
+    <string name="perm_battery_desc">সিস্টেমের ব্যাটারি সীমাবদ্ধতার মধ্যেও ওভারলে সচল রাখুন</string>
+    <string name="btn_grant">অনুমতি দিন</string>
+
+    <string name="accessibility_service_name">IslandX আপফ্রন্ট ওভারলে</string>
+    <string name="accessibility_service_desc">স্ট্যাটাস বারের উপরে IslandX দেখায় এবং নোটিফিকেশন শেড খুললে লুকিয়ে দেয়</string>
+
+    <string name="section_ambience">অ্যাম্বিয়েন্স ও গেট</string>
+    <string name="theme_label">আইল্যান্ড স্টাইল</string>
+    <string name="theme_classic">ক্লাসিক</string>
+    <string name="theme_aurora">অরোরা</string>
+    <string name="theme_frost">ফ্রস্ট</string>
+    <string name="theme_pixel">পিক্সেল</string>
+    <string name="slider_pill_scale">কমপ্যাক্ট পিলের আকার</string>
+    <string name="setting_adaptive_glow">অ্যাডাপটিভ অরা গ্লো</string>
+    <string name="setting_adaptive_glow_desc">অ্যালবাম আর্ট ও অ্যাপের রঙে হালকা কিনারা-আভা</string>
+    <string name="ambient_mode_label">মিডিয়া ব্যাকড্রপ</string>
+    <string name="ambient_blur">ঝাপসা কভার</string>
+    <string name="ambient_gradient">গ্রেডিয়েন্ট</string>
+    <string name="ambient_off">OLED</string>
+    <string name="setting_notif_quick_reply">কুইক রিপ্লাই চিপ</string>
+    <string name="setting_notif_quick_reply_desc">নোটিফিকেশনে ইনলাইন রিপ্লাই ও প্রিসেট দেখান</string>
+    <string name="setting_haptics">স্পর্শ অনুভূতি (হ্যাপটিক)</string>
+    <string name="setting_haptics_desc">প্রসারণ, স্ক্রাব ও রিপ্লাইয়ের সময় হালকা কম্পন</string>
+    <string name="setting_show_lockscreen">লক স্ক্রিনে দেখান</string>
+    <string name="setting_show_lockscreen_desc">ফোন লক থাকা অবস্থায় মিডিয়া, কল ও অ্যালার্ট দেখান</string>
+    <string name="setting_hide_sensitive_lockscreen">লক স্ক্রিন গোপনীয়তা</string>
+    <string name="setting_hide_sensitive_lockscreen_desc">আনলক না করা পর্যন্ত প্রেরক, চ্যাট, কুইক রিপ্লাই ও শর্টকাট লুকিয়ে রাখুন</string>
+    <string name="setting_hide_shade">শেড টানলে লুকান</string>
+    <string name="setting_hide_shade_desc">কুইক সেটিংস ড্রয়ারের উপরে নিজে থেকে লুকিয়ে যাবে</string>
+    <string name="setting_hide_landscape">ল্যান্ডস্কেপে লুকান</string>
+    <string name="setting_hide_landscape_desc">ফুল-স্ক্রিন ভিডিও ও গেম চলার সময় নিজে থেকে লুকিয়ে যাবে</string>
+
+    <string name="section_calibration">পাঞ্চ-হোল ক্যালিব্রেশন</string>
+    <string name="calibration_desc">কাটআউট রেটিকল গাইডসহ ১ডিপি ধাপে নিখুঁত সমন্বয়</string>
+    <string name="btn_guide_ring">গাইড রিং</string>
+    <string name="slider_top_offset">উপরের ফাঁক (Y)</string>
+    <string name="slider_horizontal_shift">কেন্দ্র সরানো (X)</string>
+    <string name="slider_idle_width">আইডল প্রস্থ</string>
+    <string name="slider_idle_height">আইডল উচ্চতা</string>
+    <string name="slider_corner_radius">কোণের বক্রতা</string>
+    <string name="btn_reset_defaults">ডিফল্টে ফিরুন</string>
+
+    <string name="section_simulate">লাইভ ইঞ্জিন ও স্যান্ডবক্স</string>
+    <string name="simulate_desc">বিভিন্ন অবস্থা, WhatsApp কুইক রিপ্লাই ও প্রিএম্পশনের প্রিভিউ দেখুন</string>
+    <string name="btn_test_music">মিউজিক</string>
+    <string name="btn_test_maps">ম্যাপ নেভ</string>
+    <string name="btn_test_charging">চার্জ</string>
+    <string name="btn_test_notif">WhatsApp</string>
+    <string name="btn_preempt_test">প্রিএম্পট</string>
+    <string name="btn_two_at_once">ডুয়াল স্লট</string>
+    <string name="btn_test_reset">আইডল</string>
+    <string name="queue_status_active">ইঞ্জিন কিউ</string>
+    <string name="queue_status_empty">আইডল // ক্যামেরা র‍্যাপ</string>
+    <string name="queue_ui_mode">মোড</string>
+
+    <string name="charging_flash">ফাস্ট চার্জ</string>
+    <string name="charging_normal">চার্জ হচ্ছে</string>
+    <string name="test_track_title">Starboy</string>
+    <string name="test_track_artist">The Weeknd</string>
+    <string name="test_sender_name">অ্যালেক্স</string>
+    <string name="test_message_content">হ্যালো! শিগগিরই বের হচ্ছ?</string>
+    <string name="playing_track_default">গান চলছে</string>
+    <string name="music_default">মিউজিক</string>
+    <string name="notif_default">নোটিফিকেশন</string>
+    <string name="reply_hint">রিপ্লাই লিখুন...</string>
+
+    <string name="section_quick_calls">কুইক কল</string>
+    <string name="setting_quick_calls">ডানে ফ্লিক করে কুইক কল</string>
+    <string name="setting_quick_calls_desc">আইডল পিল থেকে সোয়াইপ করে ফোন বা WhatsApp কলের প্রিয় তালিকা খুলুন</string>
+    <string name="perm_contacts_title">কন্ট্যাক্ট অ্যাক্সেস</string>
+    <string name="perm_contacts_desc">ঐচ্ছিক: ছবি, ফোন নম্বর ও WhatsApp লিংক পড়ার জন্য</string>
+    <string name="perm_call_title">সরাসরি কলের অনুমতি</string>
+    <string name="perm_call_desc">ঐচ্ছিক: ডায়লার না খুলে সঙ্গে সঙ্গে কল করার জন্য</string>
+    <string name="btn_manage_contacts">কন্ট্যাক্ট বাছুন (সর্বোচ্চ ৫)</string>
+    <string name="btn_grant_contacts">কন্ট্যাক্ট ও কল অ্যাক্সেসের অনুমতি দিন</string>
+    <string name="btn_grant_call">সরাসরি কলের অনুমতি দিন</string>
+    <string name="quick_calls_empty">দ্রুত অ্যাক্সেসের জন্য সর্বোচ্চ ৫ জন প্রিয় কন্ট্যাক্ট বাছুন</string>
+    <string name="quick_calls_preview">প্রিভিউ</string>
+    <string name="btn_test_incoming_call">ইনকামিং কল</string>
+    <string name="btn_test_earbuds">ইয়ারবাড</string>
+    <string name="perm_bluetooth_title">ব্লুটুথ ডিভাইসের ব্যাটারি</string>
+    <string name="perm_bluetooth_desc">ঐচ্ছিক: ইয়ারবাডের নাম ও লাইভ ব্যাটারি শতাংশ পড়ার জন্য</string>
+    <string name="perm_whatsapp_fullscreen_title">শুধু আইল্যান্ডে WhatsApp কল</string>
+    <string name="perm_whatsapp_fullscreen_desc">WhatsApp-এর ফুল-স্ক্রিন নোটিফিকেশন বন্ধ করুন, যাতে আনলক থাকা অবস্থায় ইনকামিং কল শুধু আইল্যান্ডেই দেখায়</string>
+    <string name="btn_open_settings">খুলুন</string>
+    <string name="setting_double_tap_scanner">ডাবল-ট্যাপ QR স্ক্যানার</string>
+    <string name="setting_double_tap_scanner_desc">যেকোনো সময় আইডল পিলে ডাবল-ট্যাপ করে আপনার বাছাই করা QR বা পেমেন্ট অ্যাপ খুলুন</string>
+    <string name="setting_double_tap_scanner_missing">কোনো পেমেন্ট/QR অ্যাপ বাছাই করা নেই — ইনস্টল করা UPI অ্যাপ নিজে থেকে খোঁজা হচ্ছে</string>
+</resources>

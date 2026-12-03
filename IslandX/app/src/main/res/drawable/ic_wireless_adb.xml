@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Upper Wi-Fi arcs -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M3.4,8.6C8.15,3.9 15.85,3.9 20.6,8.6L19.1,10.1C15.15,6.25 8.85,6.25 4.9,10.1Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6.8,11.9C9.65,9.1 14.35,9.1 17.2,11.9L15.7,13.4C13.65,11.4 10.35,11.4 8.3,13.4Z" />
+    <!-- Integrated ADB terminal >_ badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7.6,15.3L8.8,14.3L12.7,17.45C13.0,17.7 13.0,18.1 12.7,18.35L8.8,21.5L7.6,20.5L10.8,17.9Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M13.5,19.7L17.4,19.7L17.4,21.3L13.5,21.3Z" />
+</vector>

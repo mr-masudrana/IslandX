@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">IslandX</string>
+    <string name="app_subtitle">Interactive Cutout Overlay</string>
+    <string name="channel_name">IslandX Status</string>
+    <string name="channel_desc">Active foreground service overlay</string>
+    <string name="service_notification_title">IslandX Active</string>
+    <string name="service_notification_desc">Hardware punch-hole overlay running</string>
+
+    <string name="status_active">ACTIVE</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_granted">READY</string>
+
+    <string name="section_permissions">SYSTEM ACCESS</string>
+    <string name="perm_overlay_title">Overlay Window</string>
+    <string name="perm_overlay_desc">Draw around display cutout</string>
+    <string name="perm_notif_title">Notification &amp; Media</string>
+    <string name="perm_notif_desc">Live tracks &amp; WhatsApp reply</string>
+    <string name="perm_accessibility_title">Upfront Overlay</string>
+    <string name="perm_accessibility_desc">Stays over status bar, auto-hides on shade</string>
+    <string name="perm_post_notif_title">Service Alert</string>
+    <string name="perm_post_notif_desc">Android 13+ background keep-alive</string>
+    <string name="perm_battery_title">Battery Whitelist</string>
+    <string name="perm_battery_desc">Keep overlay alive under system battery limits</string>
+    <string name="btn_grant">GRANT</string>
+
+    <string name="accessibility_service_name">IslandX Upfront Overlay</string>
+    <string name="accessibility_service_desc">Renders IslandX above the status bar and auto-hides when notification shade opens</string>
+
+    <string name="section_ambience">AMBIENCE &amp; GATES</string>
+    <string name="theme_label">Island Style</string>
+    <string name="theme_classic">CLASSIC</string>
+    <string name="theme_aurora">AURORA</string>
+    <string name="theme_frost">FROST</string>
+    <string name="theme_pixel">PIXEL</string>
+    <string name="slider_pill_scale">Compact Pill Scale</string>
+    <string name="setting_adaptive_glow">Adaptive Aura Glow</string>
+    <string name="setting_adaptive_glow_desc">Subtle rim tint from album art &amp; apps</string>
+    <string name="ambient_mode_label">Media Backdrop</string>
+    <string name="ambient_blur">BLUR COVER</string>
+    <string name="ambient_gradient">GRADIENT</string>
+    <string name="ambient_off">OLED</string>
+    <string name="setting_notif_quick_reply">Quick Reply Chips</string>
+    <string name="setting_notif_quick_reply_desc">Show inline reply &amp; presets on notifications</string>
+    <string name="setting_haptics">Tactile Haptics</string>
+    <string name="setting_haptics_desc">Subtle tick on expand, scrub &amp; reply</string>
+    <string name="setting_show_lockscreen">Show on Lock Screen</string>
+    <string name="setting_show_lockscreen_desc">Render fluid media, calls &amp; alerts while locked</string>
+    <string name="setting_hide_sensitive_lockscreen">Lock Screen Privacy</string>
+    <string name="setting_hide_sensitive_lockscreen_desc">Hide senders, chats, quick reply &amp; shortcuts until unlocked</string>
+    <string name="setting_hide_shade">Hide on Shade Pull</string>
+    <string name="setting_hide_shade_desc">Auto-hide over Quick Settings drawer</string>
+    <string name="setting_hide_landscape">Hide in Landscape</string>
+    <string name="setting_hide_landscape_desc">Auto-hide during full-screen video &amp; games</string>
+
+    <string name="section_calibration">PUNCH-HOLE CALIBRATION</string>
+    <string name="calibration_desc">Precision 1dp steppers with cutout reticle guide</string>
+    <string name="btn_guide_ring">GUIDE RING</string>
+    <string name="slider_top_offset">Top Gap (Y)</string>
+    <string name="slider_horizontal_shift">Center Shift (X)</string>
+    <string name="slider_idle_width">Idle Width</string>
+    <string name="slider_idle_height">Idle Height</string>
+    <string name="slider_corner_radius">Corner Curve</string>
+    <string name="btn_reset_defaults">RESET DEFAULTS</string>
+
+    <string name="section_simulate">LIVE ENGINE &amp; SANDBOX</string>
+    <string name="simulate_desc">Preview states, WhatsApp quick reply &amp; preemption</string>
+    <string name="btn_test_music">Music</string>
+    <string name="btn_test_maps">Maps Nav</string>
+    <string name="btn_test_charging">Charge</string>
+    <string name="btn_test_notif">WhatsApp</string>
+    <string name="btn_preempt_test">Preempt</string>
+    <string name="btn_two_at_once">Dual Slot</string>
+    <string name="btn_test_reset">Idle</string>
+    <string name="queue_status_active">ENGINE QUEUE</string>
+    <string name="queue_status_empty">IDLE // CAMERA WRAP</string>
+    <string name="queue_ui_mode">MODE</string>
+
+    <string name="charging_flash">Fast Charge</string>
+    <string name="charging_normal">Charging</string>
+    <string name="test_track_title">Starboy</string>
+    <string name="test_track_artist">The Weeknd</string>
+    <string name="test_sender_name">Alex</string>
+    <string name="test_message_content">Hey! Heading out soon?</string>
+    <string name="playing_track_default">Playing Track</string>
+    <string name="music_default">Music</string>
+    <string name="notif_default">Notification</string>
+    <string name="reply_hint">Write a reply...</string>
+
+    <string name="section_quick_calls">QUICK CALLS</string>
+    <string name="setting_quick_calls">Flick Right Quick Calls</string>
+    <string name="setting_quick_calls_desc">Swipe from idle pill to open favorites for Phone or WhatsApp calls</string>
+    <string name="perm_contacts_title">Contacts Access</string>
+    <string name="perm_contacts_desc">Optional: read photos, phone numbers &amp; WhatsApp links</string>
+    <string name="perm_call_title">Direct Call Permission</string>
+    <string name="perm_call_desc">Optional: call immediately instead of opening the dialer first</string>
+    <string name="btn_manage_contacts">Select Contacts (Max 5)</string>
+    <string name="btn_grant_contacts">Allow Contacts &amp; Call Access</string>
+    <string name="btn_grant_call">Allow Direct Call Permission</string>
+    <string name="quick_calls_empty">Pick up to 5 favorite contacts for instant access</string>
+    <string name="quick_calls_preview">Preview</string>
+    <string name="btn_test_incoming_call">Incoming Call</string>
+    <string name="btn_test_earbuds">Earbuds</string>
+    <string name="perm_bluetooth_title">Bluetooth Device Battery</string>
+    <string name="perm_bluetooth_desc">Optional: read live earbuds name &amp; battery percentage</string>
+    <string name="perm_whatsapp_fullscreen_title">Island-Only WhatsApp Calls</string>
+    <string name="perm_whatsapp_fullscreen_desc">Turn OFF full-screen notifications for WhatsApp so incoming calls show only in Island when unlocked</string>
+    <string name="btn_open_settings">OPEN</string>
+    <string name="setting_double_tap_scanner">Double-Tap QR Scanner</string>
+    <string name="setting_double_tap_scanner_desc">Double-tap idle pill anytime to open your chosen QR or payment app</string>
+    <string name="setting_double_tap_scanner_missing">No payment/QR app selected — auto-detecting installed UPI apps</string>
+</resources>
